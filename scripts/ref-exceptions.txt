@@ -1,0 +1,17 @@
+# Paths moru's documents and scripts name that moru does not hold on
+# purpose: a member's files (or those of any repository that follows moru)
+# that the rules and the shared scripts speak of, and git's own. Read by
+# .moru/scripts/check-refs.py; a directory ending in `/` covers what is
+# under it.
+.moru/MANIFEST  # a member's: the release its sync copied
+.cargo/  # a member's cargo settings (dev-link, mutants)
+.git/  # git's own files
+docs/design/  # a member's design documents
+architecture.md  # named alone: a member's docs/design/architecture.md
+terminology.md  # named alone: a member's docs/design/terminology.md
+docs/plans/backlog.md  # a member's backlog
+docs/README.md  # a member's index of docs/
+docs/references/  # a member's external specifications
+fuzz/  # a member's cargo-fuzz workspace
+scripts/allowed-deps.txt  # a member's list of allowed crates
+scripts/size-exceptions.txt  # a member's list of long generated files

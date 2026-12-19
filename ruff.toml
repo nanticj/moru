@@ -1,0 +1,4 @@
+# ruff settings for moru's own Python scripts: the shared ones', with
+# .moru/scripts/ (where moru_conf and moru_regions live) as first party.
+extend = ".moru/scripts/ruff.toml"
+src = [".", ".moru/scripts", "scripts"]

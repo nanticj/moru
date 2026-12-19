@@ -1,0 +1,3 @@
+# *.rs files allowed above the size limit (generated data only), read by
+# .moru/scripts/check-size.py; the form: .moru/scripts/moru_exceptions.py.
+# Additions need review.

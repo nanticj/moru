@@ -1,0 +1,46 @@
+# moru
+
+> Common rules and shared tooling for the moru libraries and any
+> repository that follows them.
+
+Status: active — the rules and tooling every member follows. This
+repository has no crate of its own.
+
+## Start here
+
+- [Map of the repository](CLAUDE.md#map): every path and what it holds
+- [Rules index](.moru/rules/README.md): how rules are written, source of truth,
+  changing a rule, using moru elsewhere (`moru.conf`)
+- [moru's own rules](docs/rules.md): `.moru/` is the source here, and a
+  session working in moru changes only moru
+- [Shared just recipes](.moru/scripts/moru-common.just), with those of a
+  Rust repository (`.moru/scripts/moru.just`) and of one without Rust
+  (`.moru/scripts/moru-plain.just`)
+- [Checks and their tests](tests/checks.md);
+  [setups and bug classes](tests/scenarios.md)
+
+## Members
+
+Each member states its status in its own `llms.txt`, and in its README's
+*Scope* what its `develop` implements.
+
+- [moru-market](https://github.com/nanticj/moru-market)
+- [moru-net](https://github.com/nanticj/moru-net)
+- [moru-quant](https://github.com/nanticj/moru-quant)
+- [moru-types](https://github.com/nanticj/moru-types)
+
+<!-- >>> moru:llms-rules — generated from the moru repository; do not edit here. -->
+## Rules
+
+- [moru common rules](.moru/rules/README.md): index, maintainer decisions, source of truth
+- [Style](.moru/rules/style.md): naming, document set, document shapes, formats
+- [Documentation](.moru/rules/documentation.md): the reader (a Claude Code session), evidence, API docs
+<!-- <<< moru:llms-rules -->
+
+<!-- >>> moru:llms-optional — generated from the moru repository; do not edit here. -->
+## Optional
+
+- [Changelog](CHANGELOG.md)
+- [Security policy](SECURITY.md)
+- [License: Apache-2.0](LICENSE-APACHE) or [MIT](LICENSE-MIT)
+<!-- <<< moru:llms-optional -->
