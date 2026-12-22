@@ -1,0 +1,25 @@
+[package]
+name = "{{REPO}}"
+description = "{{DESCRIPTION}}"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "../../README.md"
+keywords = []
+categories = []
+
+[lints]
+workspace = true
+
+# Default build: zero external dependencies, but a moru member's crate marked
+# `default` in scripts/allowed-deps.txt (.moru/rules/rust.md#dependencies).
+[features]
+default = []
+
+[dependencies]
+
+[package.metadata.docs.rs]
+all-features = true

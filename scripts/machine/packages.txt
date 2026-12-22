@@ -1,0 +1,30 @@
+# Packages the apt step installs (one per line, '#' starts a comment):
+# moru's prerequisites and the command-line tools Claude Code uses, plus
+# tmux and bash-completion for the terminal.
+
+# --- Build / essentials ---
+build-essential
+pkg-config
+libssl-dev          # for building Rust crates (openssl-sys etc.)
+git
+curl
+ca-certificates
+procps              # pgrep, for guard.sh's running disk floor
+unzip
+file
+openssh-client      # ssh-keygen, for moru's tests of signed commits
+
+# --- Shell scripting ---
+shellcheck
+shfmt
+just
+
+# --- Command-line tools ---
+jq
+ripgrep
+fd-find             # command name: fdfind → linked as ~/.local/bin/fd
+tree
+
+# --- Terminal ---
+tmux
+bash-completion
