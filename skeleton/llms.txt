@@ -1,0 +1,23 @@
+# {{REPO}}
+
+> {{DESCRIPTION}}
+
+Status: pre-alpha — the README's *Scope* lists what `develop` implements.
+Part of the moru family; follows the moru common rules
+(generated copy in `.moru/`).
+
+## Start here
+
+- [README](README.md): scope, principles, license
+- [Crate root and API map](crates/{{REPO}}/src/lib.rs)
+- [Architecture](docs/design/architecture.md): decisions and their reasons
+- [Repository rules](docs/rules.md): rules specific to this repository
+- [Terminology](docs/design/terminology.md): Korean ↔ English domain terms
+  and the names in external API messages
+- [Backlog](docs/plans/backlog.md): planned work with acceptance criteria
+
+<!-- >>> moru:llms-rules -->
+<!-- <<< moru:llms-rules -->
+
+<!-- >>> moru:llms-optional -->
+<!-- <<< moru:llms-optional -->

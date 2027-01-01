@@ -1,0 +1,20 @@
+# ty settings for moru's own Python scripts (.moru/rules/python.md#toolchain),
+# read by `just lint`. ty finds the files itself, honouring .gitignore, as
+# ruff in formats.sh does not; so no `exclude` here, which would exempt a
+# file (.moru/rules/code.md).
+
+[environment]
+# The Python of the modules without inline metadata; a script's own
+# requires-python applies to it.
+python-version = "3.15"
+# The scripts import their siblings by name, as each is run from its own
+# directory.
+extra-paths = [".moru/scripts", "scripts"]
+
+[rules]
+# A script with inline metadata marks its sibling imports `# type: ignore`:
+# a member's ty, run from the member's root, does not find them (it does in
+# a module without metadata, which carries no mark: tests/self-check.sh);
+# here they resolve, so the comments are unused but must stay. This turns
+# the warning off for every file, so another unused one is found in review.
+unused-type-ignore-comment = "ignore"
